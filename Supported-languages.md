@@ -1,3 +1,3 @@
-## English = en
-## Malayalam = ml
-## Hindi = hi
+### English = en
+### Malayalam = ml
+### Hindi = hi
