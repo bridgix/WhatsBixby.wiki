@@ -13,6 +13,6 @@
 
 <a href="https://github.com/Afx-Abu/Abu-MD/wiki/HANDLERS"><img src="https://img.shields.io/badge/HANDLERS-brightgreen?style=for-the-badge&logo=appveyor%22"/></a>
 
-<a href="https://github.com/Afx-Abu/Abu-MD/wiki/Setvar-LANGUAGE"><img src="https://img.shields.io/badge/SETVAR LANGUAGE-brightgreen?style=for-the-badge&logo=appveyor%22"/></a>
+<a href="https://github.com/Afx-Abu/Abu-MD/wiki/LANGUAGE"><img src="https://img.shields.io/badge/SETVAR LANGUAGE-brightgreen?style=for-the-badge&logo=appveyor%22"/></a>
 
 <a href="https://github.com/Afx-Abu/Abu-MD/wiki/Supported-languages"><img src="https://img.shields.io/badge/SUPPORTED LANGUAGES-brightgreen?style=for-the-badge&logo=appveyor%22"/></a>
